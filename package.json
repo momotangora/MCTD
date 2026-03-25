@@ -1,0 +1,21 @@
+{
+  "name": "mctd",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:website": "turbo dev --filter=@mctd/website",
+    "dev:elearning": "turbo dev --filter=@mctd/elearning",
+    "dev:events": "turbo dev --filter=@mctd/events",
+    "dev:admin": "turbo dev --filter=@mctd/admin",
+    "build": "turbo build",
+    "lint": "turbo lint"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}

@@ -1,0 +1,80 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+:root {
+  --mctd-primary: #1A3C6E;
+  --mctd-secondary: #C8941A;
+  --mctd-bg: #FFFFFF;
+  --mctd-card: #F8FAFC;
+  --mctd-muted: #F1F5F9;
+  --mctd-destructive: #EF4444;
+  --mctd-border: #E2E8F0;
+  --mctd-text: #0F172A;
+  --mctd-text-muted: #64748B;
+}
+.dark {
+  --mctd-bg: #0F172A;
+  --mctd-card: #1E293B;
+  --mctd-muted: #334155;
+  --mctd-border: #475569;
+  --mctd-text: #F8FAFC;
+  --mctd-text-muted: #94A3B8;
+}
+* {
+  box-sizing: border-box;
+}
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--mctd-bg);
+  color: var(--mctd-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--mctd-muted);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--mctd-primary);
+  border-radius: 3px;
+}
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 8px rgba(200, 148, 26, 0.4); }
+  50% { box-shadow: 0 0 20px rgba(200, 148, 26, 0.8); }
+}
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: #C8941A; }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

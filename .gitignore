@@ -1,0 +1,35 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/db.sqlite3
+backend/staticfiles/
+backend/media/
+
+# Node
+**/node_modules/
+**/dist/
+**/.env.local
+**/.env.production
+
+# Données serveur
+data/
+backups/
+logs/
+nginx/ssl/
+
+# Env
+.env
+*.env
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Turbo
+.turbo/
